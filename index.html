@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TIC_TAC_TOE.exe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scanlines"></div>
+
+  <main class="app">
+    <h1 class="title" data-text="> TIC_TAC_TOE.exe">> TIC_TAC_TOE.exe</h1>
+
+    <div class="difficulty" role="tablist" aria-label="difficulty">
+      <button class="diff-btn active" data-diff="easy" type="button">[ EASY ]</button>
+      <button class="diff-btn" data-diff="hard" type="button">[ HARD ]</button>
+    </div>
+
+    <div class="board" id="board" role="grid" aria-label="tic tac toe board">
+      <button class="cell" data-index="0" type="button" aria-label="cell 1"></button>
+      <button class="cell" data-index="1" type="button" aria-label="cell 2"></button>
+      <button class="cell" data-index="2" type="button" aria-label="cell 3"></button>
+      <button class="cell" data-index="3" type="button" aria-label="cell 4"></button>
+      <button class="cell" data-index="4" type="button" aria-label="cell 5"></button>
+      <button class="cell" data-index="5" type="button" aria-label="cell 6"></button>
+      <button class="cell" data-index="6" type="button" aria-label="cell 7"></button>
+      <button class="cell" data-index="7" type="button" aria-label="cell 8"></button>
+      <button class="cell" data-index="8" type="button" aria-label="cell 9"></button>
+    </div>
+
+    <div class="status" id="status">> YOUR_TURN<span class="caret">_</span></div>
+
+    <div class="score">
+      <span class="score-item score-wins">WINS: <span id="score-wins">00</span></span>
+      <span class="score-item score-losses">LOSSES: <span id="score-losses">00</span></span>
+      <span class="score-item score-draws">DRAWS: <span id="score-draws">00</span></span>
+    </div>
+
+    <button class="restart" id="restart" type="button">[ NEW_GAME ]</button>
+  </main>
+</body>
+</html>
